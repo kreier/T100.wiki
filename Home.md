@@ -2,7 +2,7 @@
 
 This is our first working sample of a remotely controlled robot at the American International School Vietnam. It has been build in September 2018. That's how it looks:
 
-PICTURE
+![](panorama.jpg)
 
 The code can be found in ...
 

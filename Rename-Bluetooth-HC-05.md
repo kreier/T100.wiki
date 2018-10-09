@@ -1,0 +1,1 @@
+The instructions are explained at [[https://forum.chumbaka.asia/blog/2018/03/23/renaming-hc-05/]]

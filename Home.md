@@ -17,3 +17,5 @@ All materials were ordered at [CỬA HÀNG IC ĐÂY RỒI](https://icdayroi.com/
 * Assemble the robot
 * Connections according to __link will follow__
 * [Rename the Bluetooth chip to your unique name](Rename-Bluetooth-HC-05)
+
+![](https://github.com/matthiaskreier/T100/blob/master/image/window-view.jpg)

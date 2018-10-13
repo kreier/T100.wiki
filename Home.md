@@ -4,7 +4,7 @@ This is our first working sample of a remotely controlled robot at the American 
 
 ![](https://github.com/matthiaskreier/T100/blob/master/panorama.jpg)
 
-The bluetooth module HC-05 (as well as HC-06) are only Bluetooth 2.0 but to work with iOS we need at least Bluetooth 4.0. We created the T-110 with the AR-06 BLE (Bluetooth Low Energy - Bluetooth 4.0) module. This project is [described here](../../../T110).
+The bluetooth module HC-05 (as well as HC-06) are only Bluetooth 2.0 but to work with iOS we need at least Bluetooth 4.0. We created the T-110 with the AR-06 BLE (Bluetooth Low Energy - Bluetooth 4.0) module. This project is [described here](../../T110).
 
 ## Materials
 
